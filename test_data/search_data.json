@@ -1,0 +1,4 @@
+[
+  {"keyword": "Playwright", "expected": "valid"},
+  {"keyword": "asdfghjkl123", "expected": "invalid"}
+]
